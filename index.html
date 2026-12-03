@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پرنسس من ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:'Vazirmatn',sans-serif;
+ background:#09060b;color:#fff;overflow-x:hidden;
+}
+body:before{
+ content:"";position:fixed;inset:0;z-index:-2;
+ background:
+ radial-gradient(circle at 15% 15%,#74133b55,transparent 35%),
+ radial-gradient(circle at 85% 75%,#9b176044,transparent 35%),
+ #09060b;
+}
+#intro{
+ position:fixed;inset:0;background:#09060b;z-index:20;
+ display:flex;flex-direction:column;align-items:center;
+ justify-content:center;text-align:center;padding:25px;
+ transition:1s;
+}
+#intro h1{color:#ff7ab8;font-size:30px;margin:20px 0}
+#intro p{color:#d9b6c8;margin-bottom:25px;line-height:2}
+button{
+ border:0;padding:14px 30px;border-radius:30px;
+ background:linear-gradient(135deg,#ff4d9d,#a81761);
+ color:white;font-family:inherit;font-size:15px;
+ cursor:pointer;box-shadow:0 0 25px #ff4d9d55;
+ transition:.3s;
+}
+button:hover{transform:scale(1.05)}
+.heart{font-size:70px;animation:pulse 1.3s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+
+header{text-align:center;padding:75px 20px 45px}
+.tag{color:#ff83bb;font-size:12px;letter-spacing:3px}
+header h1{
+ font-size:clamp(32px,7vw,58px);
+ margin:18px 0;color:#ff9ac8;
+ text-shadow:0 0 30px #ff398c77;
+}
+header p{color:#d0b7c5;line-height:2.3}
+.date{
+ display:inline-block;margin-top:25px;padding:12px 23px;
+ border:1px solid #ff70ae66;border-radius:30px;
+ background:#ff4d9d12;color:#ff9ac8;
+ box-shadow:0 0 25px #ff4d9d18;
+}
+.container{max-width:900px;margin:auto;padding:15px}
+.section-title{
+ text-align:center;color:#ff91c2;
+ font-size:23px;margin:48px 0 22px;
+}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+}
+.card{
+ background:linear-gradient(145deg,#24121f,#130c14);
+ border:1px solid #ff70ae33;border-radius:20px;
+ padding:27px 20px;text-align:center;cursor:pointer;
+ transition:.3s;
+}
+.card:hover{transform:translateY(-7px);border-color:#ff70ae;box-shadow:0 10px 35px #ff398c18}
+.card .emoji{font-size:38px;margin-bottom:13px}
+.card h3{color:#ff9ac8;margin-bottom:9px}
+.card p{color:#cbb5c2;font-size:13px;line-height:2}
+
+.letter{
+ background:linear-gradient(145deg,#24121f,#120b13);
+ border:1px solid #ff70ae44;border-radius:22px;
+ padding:30px;line-height:2.5;color:#f8dce9;
+ box-shadow:0 10px 40px #0004;
+}
+.letter h3{text-align:center;color:#ff8cbd;margin-bottom:20px;font-size:22px}
+.signature{text-align:left;color:#ff9ac8;margin-top:20px}
+
+.date-card{
+ text-align:center;padding:30px 15px;
+ background:linear-gradient(145deg,#24121f,#130c14);
+ border:1px solid #ff70ae44;border-radius:22px;
+}
+.date-card .big-heart{font-size:45px;margin-bottom:12px}
+.date-card h3{color:#ff9ac8;font-size:22px;margin-bottom:12px}
+.date-card p{color:#d8b9ca;line-height:2}
+
+.gift{text-align:center;padding:25px}
+.giftbox{
+ font-size:90px;cursor:pointer;display:inline-block;
+ transition:.3s;animation:giftPulse 2s infinite;
+}
+.giftbox:hover{transform:scale(1.15) rotate(-8deg)}
+@keyframes giftPulse{50%{filter:drop-shadow(0 0 15px #ff4d9d)}}
+
+.secret{text-align:center;margin:35px 0}
+.modal{
+ display:none;position:fixed;inset:0;background:#000c;
+ z-index:30;align-items:center;justify-content:center;padding:20px;
+ backdrop-filter:blur(7px);
+}
+.modal-content{
+ max-width:420px;width:100%;
+ background:linear-gradient(145deg,#2a1423,#140b13);
+ border:1px solid #ff70ae66;border-radius:22px;
+ padding:30px;text-align:center;line-height:2;
+ box-shadow:0 0 50px #ff398c22;
+ animation:appear .3s;
+}
+@keyframes appear{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-content h2{color:#ff91c2;margin-bottom:15px}
+.modal-content p{color:#f4d9e6;margin-bottom:20px}
+
+footer{
+ text-align:center;color:#a78b9b;
+ padding:45px 15px;font-size:13px;line-height:2.5;
+ border-top:1px solid #ff70ae22;
+}
+.floating{
+ position:fixed;bottom:-35px;
+ animation:floatUp linear forwards;
+ pointer-events:none;z-index:-1;
+}
+@keyframes floatUp{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+@media(max-width:500px){
+ header{padding-top:55px}
+ .letter{padding:22px}
+ .section-title{font-size:21px}
+}
+</style>
+</head>
+<body>
+
+<!-- صفحه ورود -->
+<div id="intro">
+ <div class="heart">❤️</div>
+ <h1>یه سورپرایز کوچولو برات دارم...</h1>
+ <p>یه صفحه مخصوص یه آدم دوست‌داشتنی<br>آماده‌ای؟ 🌷</p>
+ <button onclick="enterSite()">باز کردن سورپرایز ✨</button>
+</div>
+
+<!-- سربرگ -->
+<header>
+ <div class="tag">A LITTLE SURPRISE FOR YOU</div>
+ <h1>پرنسس من 🌷</h1>
+ <p>
+ شاید تازه با هم آشنا شدیم،<br>
+ ولی بعضی آشنایی‌ها از همون اول حس قشنگی دارن.
+ </p>
+ <div class="date">❤️ تاریخ آشنایی: ۱۴۰۵/۹/۱۲</div>
+</header>
+
+<main class="container">
+
+ <h2 class="section-title">چند تا چیز کوچولو برای تو 💗</h2>
+
+ <div class="cards">
+  <div class="card" onclick="showMessage('لبخندت می‌تونه یه روز معمولی رو قشنگ‌تر کنه. امیدوارم همیشه دلیلی برای خندیدن داشته باشی! 🌸')">
+   <div class="emoji">🌸</div>
+   <h3>یه حقیقت قشنگ</h3>
+   <p>یه پیام کوچولو مخصوص تو</p>
+  </div>
+
+  <div class="card" onclick="showMessage('هنوز اول آشنایی‌مونه، ولی خوشحالم که امروز باهات آشنا شدم. 😊')">
+   <div class="emoji">💌</div>
+   <h3>یه اعتراف کوچولو</h3>
+   <p>چیزی که می‌خواستم بهت بگم</p>
+  </div>
+
+  <div class="card" onclick="showMessage('امیدوارم آشنایی‌مون پر از حرف‌های خوب، خنده‌های واقعی و خاطره‌های قشنگ بشه. ✨')">
+   <div class="emoji">✨</div>
+   <h3>یه آرزو</h3>
+   <p>برای روزهای قشنگ پیش رو</p>
+  </div>
+ </div>
+
+ <h2 class="section-title">یه نامه برای تو 💌</h2>
+
+ <div class="letter">
+  <h3>گلی من 🌷</h3>
+  راستش نمی‌خوام الکی حرفای عجیب و غریب بزنم؛
+  چون همین امروز باهات آشنا شدم.
+  ولی خب، از همین آشنایی کوچولو خوشحالم.
+
+  امیدوارم این شروع یه اتفاق قشنگ باشه؛
+  پر از خنده، شوخی، حرفای شیرین و لحظه‌هایی که
+  بعداً با یادآوریشون لبخند بزنیم.
+
+  نمی‌دونم قراره چه اتفاق‌هایی بیفته،
+  ولی امیدوارم هرچی هست قشنگ و پر از حس خوب باشه.
+
+  <div class="signature">
+   با یه عالمه آرزوی خوب برای تو ❤️
+  </div>
+ </div>
+
+ <h2 class="section-title">یه روز خاص 🌹</h2>
+
+ <div class="date-card">
+  <div class="big-heart">❤️</div>
+  <h3>۱۲ آذر ۱۴۰۵</h3>
+  <p>
+   روزی که با هم آشنا شدیم.<br>
+   شاید یه تاریخ ساده باشه،<br>
+   اما برای من یادآور یه شروع قشنگه.
+  </p>
+ </div>
+
+ <h2 class="section-title">یه هدیه کوچولو 🎁</h2>
+
+ <div class="gift">
+  <div class="giftbox" onclick="openGift()">🎁</div>
+  <p style="color:#cbb5c2;margin-top:15px">
+   روی جعبه کلیک کن تا هدیه‌ات رو ببینی!
+  </p>
+ </div>
+
+ <div class="secret">
+  <button onclick="showSecret()">یه پیام مخفی دارم برات ❤️</button>
+ </div>
+
+</main>
+
+<footer>
+ ساخته شده با کلی ذوق و یه عالمه قلب صورتی ❤️<br>
+ برای تو، گلی من 🌷
+</footer>
+
+<!-- پنجره پیام -->
+<div class="modal" id="modal" onclick="closeModal(event)">
+ <div class="modal-content">
+  <h2 id="modalTitle">یه پیام برای تو 💗</h2>
+  <p id="modalText"></p>
+  <button onclick="closeModal()">بستن ❤️</button>
+ </div>
+</div>
+
+<script>
+function enterSite(){
+ const intro=document.getElementById('intro');
+ intro.style.opacity='0';
+ setTimeout(()=>intro.style.display='none',1000);
+}
+
+function showMessage(message){
+ document.getElementById('modalTitle').textContent='یه پیام برای تو 💗';
+ document.getElementById('modalText').textContent=message;
+ document.getElementById('modal').style.display='flex';
+}
+
+function openGift(){
+ document.getElementById('modalTitle').textContent='سورپرایزت مبارک! 🎁';
+ document.getElementById('modalText').textContent=
+ 'هدیه من به تو یه آرزوی قشنگه: امیدوارم همیشه خوشحال باشی، بخندی و اتفاق‌های خوب سر راهت قرار بگیرن. ❤️🌷';
+ document.getElementById('modal').style.display='flex';
+}
+
+function showSecret(){
+ document.getElementById('modalTitle').textContent='یه راز کوچولو 🤫';
+ document.getElementById('modalText').textContent=
+ 'بین این همه آدم، خوشحالم که امروز مسیر آشنایی‌مون به هم رسید. امیدوارم کلی خاطره قشنگ بسازیم. گلی من، مراقب لبخندت باش! ❤️';
+ document.getElementById('modal').style.display='flex';
+}
+
+function closeModal(event){
+ if(!event || event.target.id==='modal'){
+  document.getElementById('modal').style.display='none';
+ }
+}
+
+function createHeart(){
+ const heart=document.createElement('div');
+ heart.className='floating';
+ heart.textContent=['❤️','💗','💕','🌸','✨'][Math.floor(Math.random()*5)];
+ heart.style.left=Math.random()*100+'vw';
+ heart.style.fontSize=(14+Math.random()*20)+'px';
+ heart.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),10000);
+}
+
+setInterval(createHeart,700);
+</script>
+
+</body>
+</html>
